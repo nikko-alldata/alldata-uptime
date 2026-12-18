@@ -4,19 +4,18 @@
     "url": "https://alldataint.com",
     "icon": "https://icons.duckduckgo.com/ip3/alldataint.com.ico",
     "slug": "all-data-international",
-    "status": "up",
-    "uptime": "99.14%",
-    "uptimeDay": "37.90%",
-    "uptimeWeek": "91.13%",
+    "status": "down",
+    "uptime": "99.16%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "91.12%",
     "uptimeMonth": "97.96%",
-    "uptimeYear": "98.27%",
+    "uptimeYear": "98.29%",
     "time": 2041,
-    "timeDay": 1869,
-    "timeWeek": 2032,
-    "timeMonth": 1854,
-    "timeYear": 2016,
+    "timeDay": 2247,
+    "timeWeek": 2026,
+    "timeMonth": 1863,
+    "timeYear": 2015,
     "dailyMinutesDown": {
-      "2026-07-29": 119,
       "2026-07-30": 318,
       "2026-07-31": 135,
       "2026-08-01": 195,
@@ -63,7 +62,8 @@
       "2026-10-28": 36,
       "2026-11-04": 18,
       "2026-12-17": 60,
-      "2026-12-16": 835
+      "2026-12-16": 835,
+      "2026-12-18": 1
     }
   },
   {
@@ -72,7 +72,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/showcase.alldataint.com.ico",
     "slug": "showcase-all-data-international",
     "status": "down",
-    "uptime": "20.41%",
+    "uptime": "20.39%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -83,7 +83,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 231,
+      "2026-12-18": 108,
+      "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -446,8 +447,7 @@
       "2025-12-22": 1440,
       "2025-12-21": 1440,
       "2025-12-20": 1440,
-      "2025-12-19": 1440,
-      "2025-12-18": 1440
+      "2025-12-19": 1440
     }
   },
   {
@@ -462,10 +462,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.27%",
     "time": 2066,
-    "timeDay": 2296,
-    "timeWeek": 2260,
-    "timeMonth": 2295,
-    "timeYear": 2170,
+    "timeDay": 2840,
+    "timeWeek": 2231,
+    "timeMonth": 2317,
+    "timeYear": 2172,
     "dailyMinutesDown": {
       "2025-12-27": 36,
       "2026-03-30": 722,
@@ -480,7 +480,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/matomo.alldataint.com.ico",
     "slug": "matomo-all-data-international",
     "status": "down",
-    "uptime": "10.12%",
+    "uptime": "10.11%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -491,7 +491,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 231,
+      "2026-12-18": 108,
+      "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -854,8 +855,7 @@
       "2025-12-22": 1440,
       "2025-12-21": 1440,
       "2025-12-20": 1440,
-      "2025-12-19": 1440,
-      "2025-12-18": 1440
+      "2025-12-19": 1440
     }
   }
 ]
