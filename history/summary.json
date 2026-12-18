@@ -5,17 +5,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/alldataint.com.ico",
     "slug": "all-data-international",
     "status": "up",
-    "uptime": "99.16%",
-    "uptimeDay": "99.67%",
-    "uptimeWeek": "91.08%",
-    "uptimeMonth": "97.95%",
-    "uptimeYear": "98.29%",
+    "uptime": "99.15%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "91.13%",
+    "uptimeMonth": "97.96%",
+    "uptimeYear": "98.27%",
     "time": 2041,
-    "timeDay": 2112,
+    "timeDay": 1976,
     "timeWeek": 2020,
     "timeMonth": 1867,
     "timeYear": 2015,
     "dailyMinutesDown": {
+      "2026-07-29": 119,
       "2026-07-30": 318,
       "2026-07-31": 135,
       "2026-08-01": 195,
@@ -62,8 +63,7 @@
       "2026-10-28": 36,
       "2026-11-04": 18,
       "2026-12-17": 60,
-      "2026-12-16": 835,
-      "2026-12-18": 5
+      "2026-12-16": 835
     }
   },
   {
@@ -83,7 +83,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-18": 113,
+      "2026-12-18": 186,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
@@ -462,7 +462,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.27%",
     "time": 2060,
-    "timeDay": 2689,
+    "timeDay": 2537,
     "timeWeek": 2269,
     "timeMonth": 2324,
     "timeYear": 2173,
@@ -491,7 +491,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-18": 113,
+      "2026-12-18": 186,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
