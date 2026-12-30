@@ -11,10 +11,10 @@
     "uptimeMonth": "94.49%",
     "uptimeYear": "98.08%",
     "time": 2015,
-    "timeDay": 1927,
-    "timeWeek": 1670,
-    "timeMonth": 1795,
-    "timeYear": 1978,
+    "timeDay": 1833,
+    "timeWeek": 1694,
+    "timeMonth": 1807,
+    "timeYear": 1962,
     "dailyMinutesDown": {
       "2026-07-31": 58,
       "2026-08-01": 195,
@@ -75,7 +75,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/showcase.alldataint.com.ico",
     "slug": "showcase-all-data-international",
     "status": "down",
-    "uptime": "20.09%",
+    "uptime": "20.06%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -86,7 +86,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-29": 314,
+      "2026-12-30": 243,
+      "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -449,8 +450,7 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
-      "2025-12-30": 1440
+      "2025-12-31": 1440
     }
   },
   {
@@ -464,11 +464,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.28%",
-    "time": 2073,
-    "timeDay": 2336,
-    "timeWeek": 2271,
-    "timeMonth": 2291,
-    "timeYear": 2183,
+    "time": 2074,
+    "timeDay": 2259,
+    "timeWeek": 2247,
+    "timeMonth": 2297,
+    "timeYear": 2184,
     "dailyMinutesDown": {
       "2026-03-30": 722,
       "2026-03-29": 1440,
@@ -482,7 +482,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/matomo.alldataint.com.ico",
     "slug": "matomo-all-data-international",
     "status": "down",
-    "uptime": "9.96%",
+    "uptime": "9.95%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -493,7 +493,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-29": 314,
+      "2026-12-30": 243,
+      "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -856,8 +857,7 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
-      "2025-12-30": 1440
+      "2025-12-31": 1440
     }
   }
 ]
