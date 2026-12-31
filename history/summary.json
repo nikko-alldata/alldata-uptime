@@ -7,14 +7,14 @@
     "status": "up",
     "uptime": "99.07%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "90.27%",
+    "uptimeWeek": "95.91%",
     "uptimeMonth": "94.49%",
     "uptimeYear": "98.08%",
     "time": 2015,
-    "timeDay": 1833,
-    "timeWeek": 1694,
-    "timeMonth": 1807,
-    "timeYear": 1962,
+    "timeDay": 1477,
+    "timeWeek": 1723,
+    "timeMonth": 1797,
+    "timeYear": 1961,
     "dailyMinutesDown": {
       "2026-07-31": 58,
       "2026-08-01": 195,
@@ -75,10 +75,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/showcase.alldataint.com.ico",
     "slug": "showcase-all-data-international",
     "status": "down",
-    "uptime": "20.06%",
+    "uptime": "20.03%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "1.38%",
+    "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 0,
     "timeDay": 0,
@@ -86,7 +86,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 243,
+      "2026-12-31": 255,
+      "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -449,8 +450,7 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
-      "2025-12-31": 1440
+      "2026-01-01": 1440
     }
   },
   {
@@ -465,9 +465,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.28%",
     "time": 2074,
-    "timeDay": 2259,
-    "timeWeek": 2247,
-    "timeMonth": 2297,
+    "timeDay": 1720,
+    "timeWeek": 2225,
+    "timeMonth": 2279,
     "timeYear": 2184,
     "dailyMinutesDown": {
       "2026-03-30": 722,
@@ -482,10 +482,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/matomo.alldataint.com.ico",
     "slug": "matomo-all-data-international",
     "status": "down",
-    "uptime": "9.95%",
+    "uptime": "9.93%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "1.38%",
+    "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 0,
     "timeDay": 0,
@@ -493,7 +493,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 243,
+      "2026-12-31": 255,
+      "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -856,8 +857,7 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
-      "2025-12-31": 1440
+      "2026-01-01": 1440
     }
   }
 ]
